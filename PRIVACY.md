@@ -1,6 +1,6 @@
 # Sena-Seble Privacy Policy
 
-Effective date: 25 December 2026
+Effective date: 26 December 2026
 
 Sena-Seble ("the app") is made by YomTech-Solutions. This policy explains
 what the app does with your information.
@@ -41,9 +41,10 @@ with its photos.
 
 The expert can save a copy of all visits as one file, to keep them safe or to
 move them to another phone. The file holds the farmers' names and kebeles, the
-photos and the expert's answers and advice. The app saves it on the phone and
-never sends it by itself: the expert chooses who gets it. Deleting a visit in
-the app does not delete it from a copy saved before.
+photos, the expert's answers and advice, and the expert's own profile (name,
+office, woreda). The app saves it on the phone and never sends it by itself: the
+expert chooses who gets it. Deleting a visit in the app does not delete it from
+a copy saved before.
 
 The expert can choose to let confirmed answers help improve the app. The app
 then offers to save a file with them, which the expert can send to us. It holds
@@ -55,8 +56,11 @@ location. Nothing is sent by the app itself.
 ## Permissions
 
 The app uses your phone's camera and photo picker only when you tap Camera
-or Gallery. It does not request contacts, microphone or storage permissions,
-and it does not access the internet to provide its features.
+or Gallery. It does not request contacts or microphone permissions, and it does
+not access the internet to provide its features.
+
+On Android 9 and older, the app asks for storage permission only to save files
+you ask for, such as a PDF report. Newer Android versions do not need it.
 
 Location is optional and used only in expert mode: if the expert starts the
 GPS guide for walking a field, the app asks for the location permission. The
